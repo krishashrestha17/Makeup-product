@@ -1,0 +1,26 @@
+*{
+    font-size: 15px;
+    font-style: italic;
+    font-family: Arial, sans-serif;
+    font-position:center;
+    color: black;
+}
+body{
+    background-color:gainsboro;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 24px;
+}
+.about-content{
+    
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
